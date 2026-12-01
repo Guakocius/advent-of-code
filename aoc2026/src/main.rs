@@ -1,3 +1,7 @@
+mod day1;
+mod utils;
+
 fn main() {
-    println!("Hello, world!");
+    day1::solution::solution1();
+    day1::solution::solution2();
 }
