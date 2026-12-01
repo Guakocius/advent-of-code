@@ -7,3 +7,7 @@ pub fn parse_file_into_string_vec(fp: &str) -> Result<Vec<String>, String> {
         .map(String::from)
         .collect())
 }
+
+pub fn multiply_vec_values(v: Vec<i32>) -> i32 {
+    v.into_iter().product()
+}
